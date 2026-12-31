@@ -1,0 +1,12 @@
+{
+  "name": "marketing-analytics-report-generator",
+  "version": "1.0.0",
+  "description": "Summarise marketing conversions and export CSV reports",
+  "main": "src/index.js",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/index.js examples/sample_data.csv",
+    "test": "node --test tests/*.test.js"
+  }
+}
